@@ -1,90 +1,26 @@
 [
   {
-    "urutan": 1,
-    "litologi": "batulempung",
-    "ketebalan_m": 3.0,
-    "ukuran_butir": "lempung",
-    "kontak_bawah": null,
-    "struktur_sedimen": "laminasi",
-    "warna": "abu-abu gelap",
-    "ketebalan_ambigu": false,
-    "catatan_ai": null
-  },
-  {
-    "urutan": 2,
-    "litologi": "batulanau",
-    "ketebalan_m": 1.2,
-    "ukuran_butir": "lanau",
-    "kontak_bawah": "gradasional",
-    "struktur_sedimen": null,
-    "warna": "abu-abu",
-    "ketebalan_ambigu": false,
-    "catatan_ai": null
-  },
-  {
-    "urutan": 3,
-    "litologi": "batupasir",
-    "ketebalan_m": 2.5,
-    "ukuran_butir": "pasir halus",
-    "kontak_bawah": "gradasional",
-    "struktur_sedimen": "laminasi sejajar",
-    "warna": "coklat muda",
-    "ketebalan_ambigu": false,
-    "catatan_ai": null
-  },
-  {
-    "urutan": 4,
-    "litologi": "batupasir",
-    "ketebalan_m": 4.0,
-    "ukuran_butir": "pasir kasar",
-    "kontak_bawah": "erosional",
-    "struktur_sedimen": "perlapisan silang-siur",
-    "warna": "abu-abu",
-    "ketebalan_ambigu": true,
-    "catatan_ai": "sekitar 4 m"
-  },
-  {
-    "urutan": 5,
-    "litologi": "konglomerat",
-    "ketebalan_m": 0.8,
-    "ukuran_butir": "kerikil",
-    "kontak_bawah": "erosional",
-    "struktur_sedimen": null,
-    "warna": null,
-    "ketebalan_ambigu": false,
-    "catatan_ai": null
-  },
-  {
-    "urutan": 6,
-    "litologi": "batulempung",
-    "ketebalan_m": 0.5,
-    "ukuran_butir": "lempung",
-    "kontak_bawah": "tegas",
-    "struktur_sedimen": null,
-    "warna": "hitam",
-    "ketebalan_ambigu": false,
-    "catatan_ai": "satuan asli: cm"
-  },
-  {
-    "urutan": 7,
-    "litologi": "napal",
+    "no": 1,
+    "litologi": "Batulempung",
     "ketebalan_m": 1.5,
-    "ukuran_butir": "lanau",
-    "kontak_bawah": "tegas",
-    "struktur_sedimen": null,
-    "warna": "putih",
-    "ketebalan_ambigu": true,
-    "catatan_ai": "rentang 1-2 m"
+    "warna": "Abu-abu gelap",
+    "struktur_sedimen": "Laminasi halus",
+    "catatan": "Kompak, sedikit karbonat"
   },
   {
-    "urutan": 8,
-    "litologi": "batugamping",
-    "ketebalan_m": 5.0,
-    "ukuran_butir": null,
-    "kontak_bawah": "tegas",
-    "struktur_sedimen": "fosil moluska",
-    "warna": "krem",
-    "ketebalan_ambigu": false,
-    "catatan_ai": null
+    "no": 2,
+    "litologi": "Batupasir",
+    "ketebalan_m": 2.5,
+    "warna": "Cokelat keabu-abuan",
+    "struktur_sedimen": "Cross-bedding",
+    "catatan": "Butir sedang, sortasi baik"
+  },
+  {
+    "no": 3,
+    "litologi": "Batugamping",
+    "ketebalan_m": 3.0,
+    "warna": "Putih kekuningan",
+    "struktur_sedimen": "Masif",
+    "catatan": "Mengandung fragmen fosil"
   }
 ]

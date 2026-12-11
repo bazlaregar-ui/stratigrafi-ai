@@ -1,0 +1,28 @@
+{
+  "arah": "bawah_ke_atas",
+  "tag": ["arah_bawah_atas", "istilah_lokal", "tanpa_ketebalan", "buatan"],
+  "lapisan": [
+    {
+      "urutan": 1,
+      "litologi": "serpih gampingan",
+      "ketebalan_m": 1.0,
+      "ukuran_butir": null,
+      "kontak_bawah": null,
+      "struktur_sedimen": "",
+      "warna": "abu-abu gelap",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    },
+    {
+      "urutan": 2,
+      "litologi": "napal pasiran",
+      "ketebalan_m": 1.0,
+      "ukuran_butir": null,
+      "kontak_bawah": "tegas",
+      "struktur_sedimen": "",
+      "warna": "kecoklatan",
+      "ketebalan_ambigu": true,
+      "catatan": "Ketebalan tidak disebut di catatan"
+    }
+  ]
+}

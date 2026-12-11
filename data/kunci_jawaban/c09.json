@@ -1,0 +1,28 @@
+{
+  "arah": "atas_ke_bawah",
+  "tag": ["perkiraan", "satuan_cm", "istilah_lokal", "buatan"],
+  "lapisan": [
+    {
+      "urutan": 1,
+      "litologi": "batulempung gampingan",
+      "ketebalan_m": 0.75,
+      "ukuran_butir": null,
+      "kontak_bawah": null,
+      "struktur_sedimen": "",
+      "warna": "kehijauan",
+      "ketebalan_ambigu": true,
+      "catatan": "Ketebalan berupa perkiraan (kira-kira 75 cm)"
+    },
+    {
+      "urutan": 2,
+      "litologi": "batupasir",
+      "ketebalan_m": 1.2,
+      "ukuran_butir": "pasir kasar",
+      "kontak_bawah": "erosional",
+      "struktur_sedimen": "",
+      "warna": "abu-abu",
+      "ketebalan_ambigu": true,
+      "catatan": "Ketebalan berupa perkiraan (sekitar 120 cm)"
+    }
+  ]
+}

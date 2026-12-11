@@ -1,0 +1,16 @@
+{
+  "arah": "bawah_ke_atas",
+  "tag": ["catatan_panjang", "arah_bawah_atas", "rentang", "buatan"],
+  "lapisan": [
+    {"urutan": 1, "litologi": "batulempung", "ketebalan_m": 1.0, "ukuran_butir": "lempung", "kontak_bawah": null, "struktur_sedimen": "", "warna": "abu-abu", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 2, "litologi": "batupasir", "ketebalan_m": 1.5, "ukuran_butir": "pasir halus", "kontak_bawah": "tegas", "struktur_sedimen": "", "warna": "krem", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 3, "litologi": "serpih", "ketebalan_m": 0.8, "ukuran_butir": null, "kontak_bawah": "gradasional", "struktur_sedimen": "", "warna": "hitam", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 4, "litologi": "batulanau", "ketebalan_m": 1.2, "ukuran_butir": "lanau", "kontak_bawah": null, "struktur_sedimen": "", "warna": "abu-abu muda", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 5, "litologi": "batugamping", "ketebalan_m": 2.0, "ukuran_butir": null, "kontak_bawah": "erosional", "struktur_sedimen": "", "warna": "abu-abu", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 6, "litologi": "napal", "ketebalan_m": 1.5, "ukuran_butir": null, "kontak_bawah": null, "struktur_sedimen": "", "warna": "putih keabu-abuan", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 7, "litologi": "batupasir", "ketebalan_m": 1.8, "ukuran_butir": "pasir sedang", "kontak_bawah": "tegas", "struktur_sedimen": "", "warna": "coklat", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 8, "litologi": "konglomerat", "ketebalan_m": 2.5, "ukuran_butir": null, "kontak_bawah": "erosional", "struktur_sedimen": "", "warna": "abu-abu gelap", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 9, "litologi": "tuf", "ketebalan_m": 1.0, "ukuran_butir": null, "kontak_bawah": null, "struktur_sedimen": "", "warna": "putih", "ketebalan_ambigu": false, "catatan": ""},
+    {"urutan": 10, "litologi": "breksi", "ketebalan_m": 1.4, "ukuran_butir": null, "kontak_bawah": "tegas", "struktur_sedimen": "", "warna": "kecoklatan", "ketebalan_ambigu": false, "catatan": ""}
+  ]
+}

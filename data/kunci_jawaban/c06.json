@@ -1,0 +1,28 @@
+{
+  "arah": "atas_ke_bawah",
+  "tag": ["satuan_ft", "singkatan", "ejaan_keliru", "buatan"],
+  "lapisan": [
+    {
+      "urutan": 1,
+      "litologi": "batulempung",
+      "ketebalan_m": 0.9144,
+      "ukuran_butir": "lempung",
+      "kontak_bawah": null,
+      "struktur_sedimen": "",
+      "warna": "coklat tua",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    },
+    {
+      "urutan": 2,
+      "litologi": "batupasir",
+      "ketebalan_m": 1.8288,
+      "ukuran_butir": null,
+      "kontak_bawah": "tegas",
+      "struktur_sedimen": "",
+      "warna": "abu-abu",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "arah": "atas_ke_bawah",
+  "tag": ["atas_ke_bawah", "struktur_sedimen", "ketebalan_ambigu", "erosional"],
+  "lapisan": [
+    {
+      "urutan": 1,
+      "litologi": "batupasir",
+      "ketebalan_m": 3.1,
+      "ukuran_butir": "pasir sedang",
+      "kontak_bawah": "erosional",
+      "struktur_sedimen": "perlapisan silang",
+      "warna": "kuning kecoklatan",
+      "ketebalan_ambigu": true,
+      "catatan": "tebal sekitar 3.1 m"
+    },
+    {
+      "urutan": 2,
+      "litologi": "batupasir kerikilan",
+      "ketebalan_m": 1.4,
+      "ukuran_butir": "kerikil",
+      "kontak_bawah": "tegas",
+      "struktur_sedimen": "",
+      "warna": "abu-abu",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    },
+    {
+      "urutan": 3,
+      "litologi": "batulempung",
+      "ketebalan_m": 2.0,
+      "ukuran_butir": "lempung",
+      "kontak_bawah": null,
+      "struktur_sedimen": "",
+      "warna": "abu-abu kehijauan",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    }
+  ]
+}

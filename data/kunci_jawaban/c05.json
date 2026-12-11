@@ -1,0 +1,39 @@
+{
+  "arah": "atas_ke_bawah",
+  "tag": ["atas_ke_bawah", "satuan_cm", "ketebalan_ambigu", "struktur_sedimen"],
+  "lapisan": [
+    {
+      "urutan": 1,
+      "litologi": "batupasir",
+      "ketebalan_m": 0.85,
+      "ukuran_butir": "pasir halus",
+      "kontak_bawah": "tegas",
+      "struktur_sedimen": "",
+      "warna": "abu-abu",
+      "ketebalan_ambigu": true,
+      "catatan": "tebal sekitar 85 cm"
+    },
+    {
+      "urutan": 2,
+      "litologi": "batulempung",
+      "ketebalan_m": 1.5,
+      "ukuran_butir": "lempung",
+      "kontak_bawah": "gradasional",
+      "struktur_sedimen": "laminasi sejajar",
+      "warna": "hitam",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    },
+    {
+      "urutan": 3,
+      "litologi": "batulanau",
+      "ketebalan_m": 0.6,
+      "ukuran_butir": "lanau",
+      "kontak_bawah": null,
+      "struktur_sedimen": "",
+      "warna": "abu-abu kecoklatan",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    }
+  ]
+}

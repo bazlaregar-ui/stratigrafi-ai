@@ -1,0 +1,28 @@
+{
+  "arah": "bawah_ke_atas",
+  "tag": ["arah_bawah_atas", "rentang", "buatan"],
+  "lapisan": [
+    {
+      "urutan": 1,
+      "litologi": "batugamping",
+      "ketebalan_m": 2.5,
+      "ukuran_butir": null,
+      "kontak_bawah": null,
+      "struktur_sedimen": "",
+      "warna": "abu-abu",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    },
+    {
+      "urutan": 2,
+      "litologi": "batupasir",
+      "ketebalan_m": 1.5,
+      "ukuran_butir": "pasir sedang",
+      "kontak_bawah": "tegas",
+      "struktur_sedimen": "",
+      "warna": "kuning kecoklatan",
+      "ketebalan_ambigu": false,
+      "catatan": ""
+    }
+  ]
+}
