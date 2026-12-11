@@ -1,0 +1,90 @@
+[
+  {
+    "urutan": 1,
+    "litologi": "batulempung",
+    "ketebalan_m": 3.0,
+    "ukuran_butir": "lempung",
+    "kontak_bawah": null,
+    "struktur_sedimen": "laminasi",
+    "warna": "abu-abu gelap",
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  },
+  {
+    "urutan": 2,
+    "litologi": "batulanau",
+    "ketebalan_m": 1.2,
+    "ukuran_butir": "lanau",
+    "kontak_bawah": "gradasional",
+    "struktur_sedimen": null,
+    "warna": "abu-abu",
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  },
+  {
+    "urutan": 3,
+    "litologi": "batupasir",
+    "ketebalan_m": 2.5,
+    "ukuran_butir": "pasir halus",
+    "kontak_bawah": "gradasional",
+    "struktur_sedimen": "laminasi sejajar",
+    "warna": "coklat muda",
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  },
+  {
+    "urutan": 4,
+    "litologi": "batupasir",
+    "ketebalan_m": 4.0,
+    "ukuran_butir": "pasir kasar",
+    "kontak_bawah": "erosional",
+    "struktur_sedimen": "perlapisan silang-siur",
+    "warna": "abu-abu",
+    "ketebalan_ambigu": true,
+    "catatan_ai": "sekitar 4 m"
+  },
+  {
+    "urutan": 5,
+    "litologi": "konglomerat",
+    "ketebalan_m": 0.8,
+    "ukuran_butir": "kerikil",
+    "kontak_bawah": "erosional",
+    "struktur_sedimen": null,
+    "warna": null,
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  },
+  {
+    "urutan": 6,
+    "litologi": "batulempung",
+    "ketebalan_m": 0.5,
+    "ukuran_butir": "lempung",
+    "kontak_bawah": "tegas",
+    "struktur_sedimen": null,
+    "warna": "hitam",
+    "ketebalan_ambigu": false,
+    "catatan_ai": "satuan asli: cm"
+  },
+  {
+    "urutan": 7,
+    "litologi": "napal",
+    "ketebalan_m": 1.5,
+    "ukuran_butir": "lanau",
+    "kontak_bawah": "tegas",
+    "struktur_sedimen": null,
+    "warna": "putih",
+    "ketebalan_ambigu": true,
+    "catatan_ai": "rentang 1-2 m"
+  },
+  {
+    "urutan": 8,
+    "litologi": "batugamping",
+    "ketebalan_m": 5.0,
+    "ukuran_butir": null,
+    "kontak_bawah": "tegas",
+    "struktur_sedimen": "fosil moluska",
+    "warna": "krem",
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  }
+]
