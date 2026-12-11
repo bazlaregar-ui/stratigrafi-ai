@@ -1,0 +1,35 @@
+[
+  {
+    "urutan": 1,
+    "litologi": "batugamping",
+    "ketebalan_m": 1.5,
+    "ukuran_butir": null,
+    "kontak_bawah": null,
+    "struktur_sedimen": null,
+    "warna": "krem",
+    "ketebalan_ambigu": true,
+    "catatan_ai": "rentang 1-2 m"
+  },
+  {
+    "urutan": 2,
+    "litologi": "batulempung",
+    "ketebalan_m": 0.5,
+    "ukuran_butir": "lempung",
+    "kontak_bawah": "tegas",
+    "struktur_sedimen": null,
+    "warna": "hitam",
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  },
+  {
+    "urutan": 3,
+    "litologi": "batupasir",
+    "ketebalan_m": 2.0,
+    "ukuran_butir": "pasir kasar",
+    "kontak_bawah": "erosional",
+    "struktur_sedimen": "perlapisan silang-siur",
+    "warna": "abu-abu",
+    "ketebalan_ambigu": true,
+    "catatan_ai": null
+  }
+]

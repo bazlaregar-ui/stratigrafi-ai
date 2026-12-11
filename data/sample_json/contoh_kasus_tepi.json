@@ -1,0 +1,46 @@
+[
+  {
+    "urutan": 1,
+    "litologi": "serpih gampingan",
+    "ketebalan_m": 25.0,
+    "ukuran_butir": null,
+    "kontak_bawah": null,
+    "struktur_sedimen": null,
+    "warna": null,
+    "ketebalan_ambigu": false,
+    "catatan_ai": "istilah tidak ada di daftar"
+  },
+  {
+    "urutan": 2,
+    "litologi": "tuf",
+    "ketebalan_m": 0.02,
+    "ukuran_butir": "bongkah",
+    "kontak_bawah": "erosional",
+    "struktur_sedimen": null,
+    "warna": null,
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  },
+  {
+    "urutan": 3,
+    "litologi": "batupasir",
+    "ketebalan_m": 0.03,
+    "ukuran_butir": null,
+    "kontak_bawah": null,
+    "struktur_sedimen": null,
+    "warna": null,
+    "ketebalan_ambigu": false,
+    "catatan_ai": null
+  },
+  {
+    "urutan": 4,
+    "litologi": "breksi",
+    "ketebalan_m": 1.0,
+    "ukuran_butir": "bongkah",
+    "kontak_bawah": "gradasional",
+    "struktur_sedimen": "pemilahan buruk, fragmen menyudut sampai membundar tanggung",
+    "warna": null,
+    "ketebalan_ambigu": true,
+    "catatan_ai": "ketebalan tidak disebut, default 1.0 m"
+  }
+]
